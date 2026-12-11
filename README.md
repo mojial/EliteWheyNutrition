@@ -1,29 +1,59 @@
-# EliteWhey Nutrition TFG
-![image](https://github.com/mojial/EliteWheyNutrition/assets/122776066/f83dcc62-7da5-4dec-8183-d90c65f3bdd8)
+# EliteWhey Nutrition
 
+A nutrition and sports-supplement web application developed with **Angular 17** as a final-degree project.
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.2.1.
+## Tech stack
 
-## Development server
+- Angular 17
+- TypeScript
+- Angular Router
+- Angular Material and CDK
+- AngularFire / Firebase
+- RxJS
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## Getting started
 
-## Code scaffolding
+### Requirements
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Node.js (compatible with the installed Angular toolchain)
+- npm
 
-## Build
+### Install dependencies
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+```bash
+npm install
+```
 
-## Running unit tests
+### Run locally
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+```bash
+npm start
+```
 
-## Running end-to-end tests
+Open [http://localhost:4200](http://localhost:4200). The Angular development server reloads the application when source files change.
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+### Production build
 
-## Further help
+```bash
+npm run build
+```
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+The generated build is written to the `dist/` directory.
+
+### Tests
+
+```bash
+npm test
+```
+
+## Project structure
+
+The Angular application source code is located in `src/`. Application components, routing and configuration are organized under `src/app/`.
+
+## Context
+
+This repository contains an academic project. It is presented as a practical example of working with Angular and the surrounding TypeScript ecosystem.
+
+---
+
+Developed by [mojial](https://github.com/mojial).
