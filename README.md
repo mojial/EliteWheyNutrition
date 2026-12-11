@@ -1,59 +1,59 @@
 # EliteWhey Nutrition
 
-A nutrition and sports-supplement web application developed with **Angular 17** as a final-degree project.
+A sports nutrition storefront built with **Angular 17**. The application brings a supplement catalogue, product details, shopping cart and customer account flows into one web interface.
+
+## Features
+
+- Browse products across supplement categories, including creatine, protein, amino acids, pre-workouts, vitamins and minerals.
+- Navigate category pages and search the catalogue.
+- Open individual product detail pages.
+- Add and remove products from the shopping cart.
+- Choose a shipping option and enter a discount code in the cart.
+- Register, sign in and access a customer profile through Firebase Authentication.
 
 ## Tech stack
 
-- Angular 17
-- TypeScript
+- Angular 17 and TypeScript
 - Angular Router
-- Angular Material and CDK
-- AngularFire / Firebase
+- Angular Material and Angular CDK
+- AngularFire and Firebase Authentication
 - RxJS
+- REST API for product catalogue data
 
-## Getting started
+## Run locally
 
-### Requirements
+**Requirements:** Node.js and npm.
 
-- Node.js (compatible with the installed Angular toolchain)
-- npm
+1. Install the project dependencies:
 
-### Install dependencies
+   ```bash
+   npm install
+   ```
 
-```bash
-npm install
-```
+2. Start the Angular development server:
 
-### Run locally
+   ```bash
+   npm start
+   ```
 
-```bash
-npm start
-```
+3. Open [http://localhost:4200](http://localhost:4200).
 
-Open [http://localhost:4200](http://localhost:4200). The Angular development server reloads the application when source files change.
-
-### Production build
+To create a production build:
 
 ```bash
 npm run build
 ```
 
-The generated build is written to the `dist/` directory.
+## Backend and authentication
 
-### Tests
+The frontend requests catalogue data from a separate API at `http://localhost:3000`, including `/products` and `/products/category/:id`. That backend is not included in this repository, so product listings and details require the API to be running separately.
 
-```bash
-npm test
-```
+Login and registration use Firebase Authentication. These flows depend on the Firebase project configured for the application.
 
-## Project structure
+## Project context
 
-The Angular application source code is located in `src/`. Application components, routing and configuration are organized under `src/app/`.
-
-## Context
-
-This repository contains an academic project. It is presented as a practical example of working with Angular and the surrounding TypeScript ecosystem.
+Developed as a final-degree project to practise building a component-based storefront with Angular and TypeScript.
 
 ---
 
-Developed by [mojial](https://github.com/mojial).
+[GitHub profile](https://github.com/mojial)
